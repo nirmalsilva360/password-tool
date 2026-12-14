@@ -1,4 +1,4 @@
-# password-tool
+# password strength checker & generator
 
 A beginner level Python CLI script to check password strength and generate random passwords.
 
