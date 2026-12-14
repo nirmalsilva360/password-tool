@@ -10,5 +10,6 @@ Generates a random password of a chosen length.
 ```bash
 python password_tool.py
 ```
+
 ## Demo
 - [View the Python script (`password_tool.py`)](https://github.com/nirmalsilva360/password-tool/blob/main/password_tool.py)
