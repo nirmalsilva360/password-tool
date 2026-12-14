@@ -5,9 +5,11 @@ uppercase = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 digits = "0123456789"
 symbols = "!@#$%^&*"
 
+print("--------------------------------")
 print("1. Check password strength")
 print("2. Generate a password")
-choice = input("Choose 1 or 2: ")
+print("--------------------------------")
+choice = input("Select Option: ")
 
 if choice == "1":
     password = input("Enter a password to check: ")
