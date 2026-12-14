@@ -12,4 +12,4 @@ python password_tool.py
 ```
 
 ## Code View
-- [View the Python script (`password_tool.py`)](https://github.com/nirmalsilva360/password-tool/blob/main/password_tool.py)
+- [View (`password_tool.py`)](https://github.com/nirmalsilva360/password-tool/blob/main/password_tool.py)
