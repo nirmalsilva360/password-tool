@@ -5,9 +5,9 @@ uppercase = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 digits = "0123456789"
 symbols = "!@#$%^&*"
 
-print("--------------------------------"\n)
+print("--------------------------------")
 print("1.Check password strength")
-print("2.Generate a password"\n)
+print("2.Generate a password")
 print("--------------------------------")
 choice = input("Select Option: ")
 
@@ -57,7 +57,7 @@ elif choice == "2":
     for i in range(length):
         password = password + random.choice(all_chars)
 
-    print("Password Generated!"\n,password)
+    print("Password Generated!\n>>> ",password)
 
 else:
     print("Invalid choice.")
