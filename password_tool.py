@@ -57,7 +57,7 @@ elif choice == "2":
     for i in range(length):
         password = password + random.choice(all_chars)
 
-    print("Password Generated"\n,password)
+    print("Password Generated!"\n,password)
 
 else:
     print("Invalid choice.")
