@@ -5,9 +5,9 @@ uppercase = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 digits = "0123456789"
 symbols = "!@#$%^&*"
 
-print("--------------------------------")
-print("1. Check password strength")
-print("2. Generate a password")
+print("--------------------------------"\n)
+print("1.Check password strength")
+print("2.Generate a password"\n)
 print("--------------------------------")
 choice = input("Select Option: ")
 
