@@ -1,3 +1,4 @@
+![Password tool header](header.jpeg)
 # Password strength checker & generator
 
 A beginner level Python CLI script to check password strength and generate random passwords.
