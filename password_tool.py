@@ -5,10 +5,12 @@ uppercase = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 digits = "0123456789"
 symbols = "!@#$%^&*"
 
-print("--------------------------------")
-print("1.Check password strength")
-print("2.Generate a password")
-print("--------------------------------")
+print("█▀█ ▄▀█ █▀ █▀ █░█░█ █▀█ █▀█ █▀▄   ▀█▀ █▀█ █▀█ █░░")
+print("█▀▀ █▀█ ▄█ ▄█ ▀▄▀▄▀ █▄█ █▀▄ █▄▀   ░█░ █▄█ █▄█ █▄▄")
+print("--------------------------------------------------------")
+print("1.Check Password Strength")
+print("2.Generate a Password")
+print("--------------------------------------------------------")
 choice = input("Select Option: ")
 
 if choice == "1":
