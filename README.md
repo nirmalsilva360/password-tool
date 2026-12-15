@@ -3,9 +3,9 @@
 
 A beginner level Python CLI script to check password strength and generate random passwords.
 
-It Checks password length and character types (lowercase, uppercase, digits, symbols)
-
-Generates a random password of a chosen length.
+## Features
+- Checks password length and character types (lowercase, uppercase, digits, symbols).
+- Generates a random password of a chosen length.
 
 ## How to run
 ```bash
