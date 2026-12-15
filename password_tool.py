@@ -62,4 +62,4 @@ elif choice == "2":
     print("Password Generated!\n>>> ",password)
 
 else:
-    print("Invalid choice.")
+    print("Invalid Choice..")
