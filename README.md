@@ -13,4 +13,7 @@ python password_tool.py
 ```
 
 ## How to use
+- Run the script and type 1 to check the strength of an existing password, or 2 to generate a new random password.
+
+- Follow the on-screen prompts to enter your password or desired length.
 ![Password tool demo 01](demo.gif)
