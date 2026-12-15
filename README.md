@@ -13,7 +13,4 @@ python password_tool.py
 ```
 
 ## Demo 1
-![Password tool demo 01](demo.gif)
-
-## Demo 2
-![Password tool demo 02](demo2.gif)
+![Password tool demo 01]()
