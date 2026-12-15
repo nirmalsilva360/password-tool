@@ -12,5 +12,5 @@ Generates a random password of a chosen length.
 python password_tool.py
 ```
 
-## How To Use
+## How to use
 ![Password tool demo 01](demo.gif)
